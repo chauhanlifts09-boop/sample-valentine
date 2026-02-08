@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen">
+        <div class="card">
+            <h2>Enter the Secret Code ❤️</h2>
+            <input type="password" id="password-input" placeholder="Hint: Our anniversary?">
+            <button onclick="checkPassword()">Unlock</button>
+            <p id="error-msg"></p>
+        </div>
+    </div>
+
+    <div id="main-content" style="display: none;">
+        <h1>Happy Valentine's Day!</h1>
+        <div class="gallery">
+            <img src="us1.jpg" alt="Our first date">
+            <img src="us2.jpg" alt="Cute moment">
+        </div>
+        <p>I love you more than code! 💌</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
